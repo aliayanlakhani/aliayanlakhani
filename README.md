@@ -14,14 +14,14 @@ I build simulation models, write the code that runs them, and check whether the 
 
 ![VTOL flight](assets/vtol_flight.gif)
 
-*Figure 2. A 1.34 km corridor I planned with 3D A* and flew with the Simscape Multibody drone through hover, transition and cruise up to 26 m/s. The altitude droop in transition (max 3.2 m) is the open issue I handed to the controls team. TUM Software Lab with MathWorks (team repository is private).*
+*Figure 2. A 1.34 km corridor I planned with 3D A* and flew with the Simscape Multibody drone through hover, transition and cruise up to 26 m/s. The altitude droop in transition (max 3.2 m) is the open issue I handed to the controls team. TUM Software Lab with MathWorks ([my part of the code](https://github.com/aliayanlakhani/vtol-sar-path-planning-perception)).*
 
 ### 🔬 Selected work
 
 | Project | What I built | Measured result |
 |---|---|---|
 | **Rotating beam state estimation**<br>TUM × Wölfel Group | Modal beam + sensor model; bootstrap PF, EKF, UKF and EnKF on the same model; 8 scenarios × 10 Monte Carlo runs; sensor placement study | Azimuth 0.20–0.27°, bending 0.8–1.0 mm. PF fails at 25 Hz sampling (ESS < 1 %), EKF/UKF do not. Best sensor position 0.7–0.8 L. [Code](https://github.com/aliayanlakhani/rotating-beam-state-estimation) |
-| **VTOL rescue drone**<br>TUM Software Lab × MathWorks | 3D A* planner with obstacle clearance, arc fillets and lookahead braking; integration with gain-scheduled LQI control on the multibody plant; four benchmark scenarios for the controls team | RMS tracking error 0.30–0.42 m in hover scenarios, 1.0 m over the 1.34 km multi-regime corridor; min. obstacle clearance 0.78–2.25 m |
+| [**VTOL rescue drone: path planning & perception**](https://github.com/aliayanlakhani/vtol-sar-path-planning-perception)<br>TUM Software Lab × MathWorks | My part: RGB + thermal YOLOv8 detection and sensor concept; 3D A* planner with obstacle clearance, arc fillets and lookahead braking; integration with gain-scheduled LQI control on the multibody plant; four benchmark scenarios for the controls team | RMS tracking error 0.30–0.42 m in hover scenarios, 1.0 m over the 1.34 km multi-regime corridor; min. obstacle clearance 0.78–2.25 m |
 | **Crash box UQ** — B.Sc. thesis<br>AUDI AG | Monte Carlo framework around PAM-CRASH with automated load cases (Python, Bash, LoCo) | Thesis grade 1.5 |
 | **Layout machine detection**<br>Krones AG | Rotation-invariant template matching + YOLO / Detectron2 on CAD layout drawings | About 80 % of layout generation automated, human-in-the-loop |
 | [fem2d-plane-stress](https://github.com/aliayanlakhani/fem2d-plane-stress) | Q4 plane-stress FEM solver from scratch | Patch test exact; 0.4 % error vs. Timoshenko beam |
