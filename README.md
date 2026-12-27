@@ -2,13 +2,13 @@
 
 **M.Sc. Computational Mechanics, Technical University of Munich.** B.Sc. Mechatronic Systems Engineering (focus: simulation), Rhine-Waal University.
 
-I build simulation models, write the code that runs them, and check whether the answer can be trusted: crash simulation and uncertainty quantification at AUDI, state estimation for rotating structures, and computer vision for factory automation at Krones. Looking for a working student position, internship or master thesis in computational mechanics, CAE and simulation.
+I build simulation models, write the code that runs them, and check whether the answer can be trusted: crash simulation and uncertainty quantification at AUDI, state estimation for rotating structures, and computer vision for factory automation at Krones.
 
-### ▶ One accelerometer, a rotating beam, and a particle filter
+### ▶ One accelerometer on a wind turbine blade, and a particle filter
 
 ![Rotating beam particle filter](assets/rotating_beam_pf.gif)
 
-*Figure 1. My bootstrap particle filter reconstructs rotor azimuth (left) and beam bending (right) from a single MEMS accelerometer, starting from a fully unknown phase. Azimuth RMSE 0.22°, bending RMSE 1.2 mm. TUM project with the Wölfel Group. Code: [rotating-beam-state-estimation](https://github.com/aliayanlakhani/rotating-beam-state-estimation).*
+*Figure 1. My bootstrap particle filter reconstructs rotor azimuth (left) and blade bending (right) from a single MEMS accelerometer on the blade, starting from a fully unknown phase. Azimuth RMSE 0.22°, bending RMSE 1.2 mm. TUM project with the Wölfel Group. Code: [rotating-beam-state-estimation](https://github.com/aliayanlakhani/rotating-beam-state-estimation).*
 
 ### ▶ A* path planning flown by a multibody VTOL model
 
