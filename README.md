@@ -1,20 +1,21 @@
-## Ali Ayan Lakhani
+<p align="center"><img src="https://aliayanlakhani.github.io/assets/icon.svg" width="64" alt=""></p>
 
-**M.Sc. Computational Mechanics, Technical University of Munich.** B.Sc. Mechatronic Systems Engineering (focus: simulation), Rhine-Waal University.
+<h1 align="center">A simulation is only as good as its <i>error bar</i>.</h1>
 
-I build simulation models, write the code that runs them, and check whether the answer can be trusted: crash simulation and uncertainty quantification at AUDI, state estimation for rotating structures, and computer vision for factory automation at Krones.
+<p align="center"><b>Ali Ayan Lakhani</b> · M.Sc. Computational Mechanics, TUM · Munich<br>
+<i>Crash boxes at AUDI. A rotor blade with one sensor. A rescue drone in the Alps.</i> One question every time: how far can we trust the answer?</p>
 
-### ▶ One accelerometer on a wind turbine blade, and a particle filter
+<p align="center"><a href="https://aliayanlakhani.github.io">Website</a> · <a href="https://aliayanlakhani.github.io/CV_Ali_Ayan_Lakhani_EN.pdf">CV (EN)</a> · <a href="https://aliayanlakhani.github.io/Lebenslauf_Ali_Ayan_Lakhani_DE.pdf">Lebenslauf (DE)</a> · <a href="https://www.linkedin.com/in/ali-ayan-lakhani">LinkedIn</a></p>
 
-![Rotating beam particle filter](assets/rotating_beam_pf.gif)
+### ▶ My work, running
 
-*Figure 1. My bootstrap particle filter reconstructs rotor azimuth (left) and blade bending (right) from a single MEMS accelerometer on the blade, starting from a fully unknown phase. Azimuth RMSE 0.22°, bending RMSE 1.2 mm. TUM project with the Wölfel Group. Code: [rotating-beam-state-estimation](https://github.com/aliayanlakhani/rotating-beam-state-estimation).*
+![Wind turbine blade with one MEMS sensor](assets/wind_turbine_pf.gif)
 
-### ▶ A* path planning flown by a multibody VTOL model
+*Figure 1. One MEMS accelerometer on a rotor blade; my bootstrap particle filter recovers rotor azimuth and blade bending from it, starting from an unknown phase. Azimuth RMSE 0.22°, bending RMSE 1.2 mm. TUM × Wölfel Group. Code: [rotating-beam-state-estimation](https://github.com/aliayanlakhani/rotating-beam-state-estimation).*
 
 ![VTOL flight](assets/vtol_flight.gif)
 
-*Figure 2. A 1.34 km corridor I planned with 3D A* and flew with the Simscape Multibody drone through hover, transition and cruise up to 26 m/s. The altitude droop in transition (max 3.2 m) is the open issue I handed to the controls team. TUM Software Lab with MathWorks ([my part of the code](https://github.com/aliayanlakhani/vtol-sar-path-planning-perception)).*
+*Figure 2. My 3D A\* reference over a 1.34 km corridor, flown by the team's Simscape Multibody VTOL (right: real airframe geometry) through hover, transition and cruise up to 26 m/s. My part of the TUM Software Lab × MathWorks: path planning and perception. Code: [vtol-sar-path-planning-perception](https://github.com/aliayanlakhani/vtol-sar-path-planning-perception).*
 
 ### 🔬 Selected work
 
