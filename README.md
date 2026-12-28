@@ -1,5 +1,3 @@
-<p align="center"><img src="https://aliayanlakhani.github.io/assets/icon.svg" width="64" alt=""></p>
-
 <h1 align="center">A simulation is only as good as its <i>error bar</i>.</h1>
 
 <p align="center"><b>Ali Ayan Lakhani</b> · M.Sc. Computational Mechanics, TUM · Munich<br>
